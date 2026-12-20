@@ -1,0 +1,100 @@
+body.simple {
+  --bg: var(--paper);
+  --fg: var(--ink);
+  --muted: var(--ink-muted);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.simple-top {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 22px var(--gutter);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.simple main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 var(--gutter) 120px;
+}
+
+.s-intro {
+  padding: 72px 0 40px;
+}
+
+.s-intro .display {
+  font-size: clamp(48px, 8vw, 104px);
+}
+
+.s-intro .lede {
+  margin-left: 0;
+}
+
+.s-index ol {
+  list-style: none;
+  padding: 0;
+  margin: 56px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.s-index a {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  gap: 12px;
+  align-items: baseline;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.s-index .s-out {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  letter-spacing: 0;
+}
+
+.s-case {
+  padding-top: 120px;
+  scroll-margin-top: 24px;
+}
+
+.s-case h2 {
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.s-summary {
+  font-size: 20px;
+  line-height: 1.5;
+  max-width: 44ch;
+  margin: 18px 0 0;
+}
+
+.s-case .roles {
+  margin-left: 0;
+}
+
+@media (max-width: 760px) {
+  .s-index a {
+    grid-template-columns: 40px 1fr;
+  }
+  .s-index .s-out {
+    grid-column: 2;
+  }
+  .simple .roles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}

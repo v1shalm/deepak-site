@@ -1,0 +1,41 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-19T08:03:54.914Z",
+        "reason": "Design brief: typography modelled on Linear and Stripe; Inter Display is Linear's face and the brainstorm names it as the stand-in until a Söhne licence is decided"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T09:16:05.867Z",
+        "reason": "Claude's call: tight leading (0.8 to 0.92) is set only on condensed display headlines in the poster references; body and paragraph text stay at 1.45 to 1.6"
+      },
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "files": [
+          "v2/index.html"
+        ],
+        "createdAt": "2026-12-20T07:35:42.374Z",
+        "reason": "Claude's call: the user asked for v2 to match a reference video set in a neutral grotesk; Geist is the closest match"
+      },
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "files": [
+          "src/v2.css"
+        ],
+        "createdAt": "2026-12-20T07:35:42.390Z",
+        "reason": "Claude's call: same reference-matching choice as v2/index.html"
+      }
+    ]
+  }
+}
