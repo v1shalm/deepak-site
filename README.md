@@ -20,7 +20,7 @@ Open http://localhost:5173 for v1 and http://localhost:5173/v2/ for v2.
 npm run build
 ```
 
-The output goes to `dist/`.
+The output goes to `dist/`. Every push to `main` deploys to production on Vercel.
 
 ## Stack
 
